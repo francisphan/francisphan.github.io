@@ -4,8 +4,12 @@ Personal site for Francis Phan: résumé first, projects second, photography as
 the personality splash. Jekyll on GitHub Pages, served at https://francisphan.github.io.
 
 ```bash
-bundle exec jekyll serve   # http://localhost:4000
+docker compose up          # http://localhost:4000, rebuilds and live-reloads on save
+docker compose build       # after changing the Gemfile
 ```
+
+No Docker? `bundle exec jekyll serve` with Ruby 3.3. Every pull request is also
+built by `.github/workflows/build.yml`, the same builder GitHub Pages uses.
 
 ## Where things live
 
