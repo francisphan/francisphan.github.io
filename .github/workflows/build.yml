@@ -1,0 +1,17 @@
+# Build the site on every pull request with the same action GitHub Pages
+# uses, so a broken build shows up before merge.
+name: Build
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
