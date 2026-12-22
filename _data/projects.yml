@@ -4,7 +4,7 @@
 # `image` (optional) replaces the terminal header with a screenshot.
 # `private` (instead of `repo`) labels a project whose code isn't public.
 - name: "agent-b"
-  repo: "https://github.com/francisphan/agent-b"
+  private: "Private repo"
   image: "/images/projects/agent-b.jpg"
   image_alt: "agent-b, shown by its mascot, a German shepherd secret agent in dark glasses: Claude Desktop and a Slack assistant connect to the agent-b MCP server (OAuth, token-gated writes, guest 360), which fans out to Salesforce, NetSuite, Pardot and OPERA PMS"
   lang: "Python"
@@ -49,7 +49,7 @@
   description: "Hong Kong mahjong in the browser, solo against three bots or online with friends over WebRTC with no server needed. A guided round and five short lessons teach newcomers to play."
 
 - name: "Guest Sync (OPERA → Salesforce)"
-  repo: "https://github.com/francisphan/opera-file-sync"
+  private: "Private repo"
   image: "/images/projects/guest-sync.jpg"
   image_alt: "Guest Sync, shown by its mascot, a bellhop corgi with a service bell: it polls OPERA PMS's on-prem Oracle database, scores duplicates, and upserts guest records into Salesforce, with pause-and-replay and automated deploys"
   lang: "JavaScript"
@@ -60,7 +60,7 @@
   description: "Syncs hotel guest records from OPERA PMS's Oracle database into Salesforce. Duplicate detection by probability scoring across name, location, and stay dates; ships as a single executable running as a Windows service."
 
 - name: "Sabueso"
-  repo: "https://github.com/francisphan/Sabueso"
+  private: "Private repo"
   image: "/images/projects/sabueso.jpg"
   image_alt: "Sabueso, a bloodhound mascot in a red bandana, beside its architecture: twice a week it pulls arriving guests from Salesforce, researches each with Gemini search grounding, checks photos with Claude vision, and emails an HTML report through Gmail; separately, staff ask the Sabueso Slack bot, a Claude agent loop that calls agent-b's MCP tools for Salesforce, NetSuite and OPERA, with writes needing confirmation"
   lang: "Python"
