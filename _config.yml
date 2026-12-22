@@ -13,6 +13,8 @@ exclude:
   - Gemfile.lock
   - README.md
   - favicon.psd
+  - Dockerfile
+  - compose.yaml
 
 sass:
   sass_dir: _sass
